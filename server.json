@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zaibimughal/guardcue",
+  "name": "io.github.ZaibiMughal/guardcue",
   "title": "GuardCue",
   "description": "Plain English security checks for apps built with AI tools, with the exact fix to paste.",
   "repository": {
