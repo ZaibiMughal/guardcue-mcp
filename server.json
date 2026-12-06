@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zaibimughal/guardcue",
+  "title": "GuardCue",
+  "description": "Plain English security checks for apps built with AI tools, with the exact fix to paste.",
+  "repository": {
+    "url": "https://github.com/ZaibiMughal/guardcue-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://guardcue.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.guardcue.com/api/v1/mcp"
+    }
+  ]
+}
