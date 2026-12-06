@@ -67,7 +67,7 @@ GuardCue only reads. It never changes your site or your code itself: your AI too
 
 ## Registry
 
-`server.json` in this repository is the listing for the official [MCP Registry](https://registry.modelcontextprotocol.io).
+GuardCue is listed in the official [MCP Registry](https://registry.modelcontextprotocol.io) as `com.guardcue/guardcue`. `server.json` in this repository mirrors that listing.
 
 ## License
 
